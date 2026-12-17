@@ -5,11 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Portofolio | Muhammad Arkan Zaky</title>
 
+  <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
+  <!-- Konfigurasi kustom Tailwind CSS -->
   <script>
     tailwind.config = {
       theme: {
@@ -30,12 +33,15 @@
 
 <body class="font-sans text-slate-700 antialiased">
 
+  <!-- ==================== NAVBAR ==================== -->
   <header class="sticky top-0 z-50 bg-white shadow-sm">
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <!-- Logo / nama -->
       <a href="#home" class="text-xl font-extrabold text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-warna rounded">
         ArkanZaky<span class="text-tide">.</span>
       </a>
 
+      <!-- Menu navigasi desktop -->
       <ul class="hidden items-center gap-8 text-sm font-semibold md:flex">
         <li><a href="#home" class="text-slate-600 transition hover:text-tide focus:outline-none focus-visible:ring-2 focus-visible:ring-warna rounded">Home</a></li>
         <li><a href="#tentang" class="text-slate-600 transition hover:text-tide focus:outline-none focus-visible:ring-2 focus-visible:ring-warna rounded">Tentang</a></li>
@@ -43,6 +49,7 @@
         <li><a href="#kontak" class="text-slate-600 transition hover:text-tide focus:outline-none focus-visible:ring-2 focus-visible:ring-warna rounded">Kontak</a></li>
       </ul>
 
+      <!-- Tombol hamburger untuk mobile -->
       <button id="menu-btn" type="button" aria-label="Buka menu" aria-expanded="false"
         class="rounded p-2 text-ink hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-warna active:bg-slate-200 md:hidden">
         <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -51,6 +58,7 @@
       </button>
     </nav>
 
+    <!-- Menu navigasi mobile -->
     <ul id="mobile-menu" class="hidden border-t border-slate-100 bg-white px-6 pb-4 text-sm font-semibold md:hidden">
       <li><a href="#home" class="block py-3 text-slate-600 hover:text-tide">Home</a></li>
       <li><a href="#tentang" class="block py-3 text-slate-600 hover:text-tide">Tentang</a></li>
@@ -60,19 +68,23 @@
   </header>
 
   <main>
+    <!-- ==================== HERO SECTION ==================== -->
     <section id="home" class="scroll-mt-20 relative overflow-hidden bg-gradient-to-br from-ink via-ink to-tide text-white">
       <div class="absolute inset-0 bg-ink/70"></div>
 
       <div class="relative mx-auto flex max-w-6xl flex-col items-center gap-8 px-6 py-20 text-center md:py-28">
-        <div class="flex h-32 w-32 items-center justify-center rounded-full border-4 border-warna bg-ink text-4xl font-extrabold md:h-40 md:w-40 md:text-5xl">
-         <div class="flex h-32 w-32 items-center justify-center rounded-full border-4 border-warna bg-ink text-4xl font-extrabold text-white md:h-40 md:w-40 md:text-5xl" role="img" aria-label="MAZ">MAZ</div>
+        <!-- Placeholder foto profil berupa inisial -->
+        <div class="flex h-32 w-32 items-center justify-center rounded-full border-4 border-warna bg-ink text-4xl font-extrabold text-white md:h-40 md:w-40 md:text-5xl" role="img" aria-label="MAZ">
+          MAZ
         </div>
 
+        <!-- Nama lengkap dan tagline -->
         <div>
           <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">Muhammad Arkan Zaky</h1>
           <p class="mt-4 text-lg text-slate-200 md:text-xl">Social Media Designer | UI UX Designer</p>
         </div>
 
+        <!-- Tombol aksi -->
         <div class="flex flex-col gap-3 sm:flex-row">
           <a href="#proyek"
             class="rounded-lg bg-warna px-6 py-3 font-bold text-ink transition hover:bg-yellow-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/60 active:scale-95">
@@ -86,8 +98,10 @@
       </div>
     </section>
 
+    <!-- ==================== ABOUT SECTION ==================== -->
     <section id="tentang" class="scroll-mt-20 bg-white pt-12 pb-6 md:pt-16 md:pb-8">
       <div class="mx-auto grid max-w-6xl gap-12 px-6 md:grid-cols-2">
+        <!-- Bio singkat -->
         <div>
           <h2 class="text-3xl font-extrabold text-ink">Tentang Saya</h2>
           <div class="mt-6 space-y-4 text-justify leading-relaxed">
@@ -97,6 +111,7 @@
           </div>
         </div>
 
+        <!-- Daftar skills -->
         <div>
           <h3 class="text-xl font-bold text-ink">Skills</h3>
           <ul class="mt-6 flex flex-wrap gap-3">
@@ -106,42 +121,55 @@
             <li class="rounded-full border-2 border-tide/50 px-4 py-2 text-sm font-semibold text-tide transition hover:bg-tide hover:text-white">Git</li>
             <li class="rounded-full border-2 border-tide/50 px-4 py-2 text-sm font-semibold text-tide transition hover:bg-tide hover:text-white">CorelDRAW</li>
           </ul>
-          </ul>
         </div>
       </div>
     </section>
 
+    <!-- ==================== PROJECTS SECTION ==================== -->
     <section id="proyek" class="scroll-mt-20 bg-slate-50 pt-8 pb-12 md:pt-10 md:pb-16">
       <div class="mx-auto max-w-6xl px-6">
         <h2 class="text-3xl font-extrabold text-ink">Proyek</h2>
         <p class="mt-2 max-w-xl">Beberapa proyek yang pernah saya kerjakan.</p>
 
+        <!-- Kartu proyek: satu kolom mobile, dua tablet, tiga desktop -->
         <div class="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 
+          <!-- Kartu proyek 1 -->
           <article class="flex flex-col overflow-hidden rounded-xl bg-white shadow transition hover:-translate-y-1 hover:shadow-lg">
-            <img src="p1.png" alt="Gambar Proyek 1" class="aspect-video w-full object-cover object-top" />
+            <div class="flex aspect-video w-full flex-col items-center justify-center bg-gradient-to-br from-emerald-700 via-teal-600 to-ink p-4 text-center text-white">
+              <span class="text-3xl font-extrabold tracking-wide">WEB</span>
+              <span class="mt-1 text-xs uppercase tracking-widest text-emerald-100">Toko Online</span>
+            </div>
             <div class="flex flex-1 flex-col p-6">
               <h3 class="text-lg font-bold text-ink">Website Toko Online</h3>
               <p class="mt-2 text-sm leading-relaxed">Halaman katalog produk responsif dengan keranjang belanja sederhana.</p>
-              <button type="button" data-project="0" class="mt-auto inline-block self-start rounded-lg bg-ink px-4 py-2 text-sm font-bold text-white transition hover:bg-tide focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95" style="margin-top:1.25rem">Lihat Detail</button>
+              <button type="button" data-project="0" class="mt-5 inline-block self-start rounded-lg bg-ink px-4 py-2 text-sm font-bold text-white transition hover:bg-tide focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95">Lihat Detail</button>
             </div>
           </article>
 
+          <!-- Kartu proyek 2 -->
           <article class="flex flex-col overflow-hidden rounded-xl bg-white shadow transition hover:-translate-y-1 hover:shadow-lg">
-            <img src="p2.png" alt="Gambar Proyek 2" class="aspect-video w-full object-cover object-top" />
+            <div class="flex aspect-video w-full flex-col items-center justify-center bg-gradient-to-br from-rose-700 via-red-600 to-ink p-4 text-center text-white">
+              <span class="text-3xl font-extrabold tracking-wide">UI/UX</span>
+              <span class="mt-1 text-xs uppercase tracking-widest text-rose-100">E-Voting App</span>
+            </div>
             <div class="flex flex-1 flex-col p-6">
               <h3 class="text-lg font-bold text-ink">Desain UI/UX</h3>
               <p class="mt-2 text-sm leading-relaxed">Design User Interface dan User Experience untuk aplikasi web.</p>
-              <button type="button" data-project="1" class="mt-auto inline-block self-start rounded-lg bg-ink px-4 py-2 text-sm font-bold text-white transition hover:bg-tide focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95" style="margin-top:1.25rem">Lihat Detail</button>
+              <button type="button" data-project="1" class="mt-5 inline-block self-start rounded-lg bg-ink px-4 py-2 text-sm font-bold text-white transition hover:bg-tide focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95">Lihat Detail</button>
             </div>
           </article>
 
+          <!-- Kartu proyek 3 -->
           <article class="flex flex-col overflow-hidden rounded-xl bg-white shadow transition hover:-translate-y-1 hover:shadow-lg">
-            <img src="p3.png" alt="Gambar Proyek 3" class="aspect-video w-full object-cover object-top" />
+            <div class="flex aspect-video w-full flex-col items-center justify-center bg-gradient-to-br from-indigo-800 via-tide to-warna p-4 text-center text-white">
+              <span class="text-3xl font-extrabold tracking-wide">SOSMED</span>
+              <span class="mt-1 text-xs uppercase tracking-widest text-sky-100">Desain Carousel</span>
+            </div>
             <div class="flex flex-1 flex-col p-6">
               <h3 class="text-lg font-bold text-ink">Desain Sosial Media</h3>
-              <p class="mt-2 text-sm leading-relaxed">Desain visual untuk digunakan diplatform sosial media seperti Instagram, Facebook, dan Twitter.</p>
-              <button type="button" data-project="2" class="mt-auto inline-block self-start rounded-lg bg-ink px-4 py-2 text-sm font-bold text-white transition hover:bg-tide focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95" style="margin-top:1.25rem">Lihat Detail</button>
+              <p class="mt-2 text-sm leading-relaxed">Desain visual untuk digunakan di platform sosial media seperti Instagram, Facebook, dan Twitter.</p>
+              <button type="button" data-project="2" class="mt-5 inline-block self-start rounded-lg bg-ink px-4 py-2 text-sm font-bold text-white transition hover:bg-tide focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95">Lihat Detail</button>
             </div>
           </article>
 
@@ -150,8 +178,10 @@
     </section>
   </main>
 
-  <footer id="kontak" class="bg-ink text-slate-300">
-    <div class="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-3"> 
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="kontak" class="scroll-mt-20 bg-ink text-slate-300">
+    <div class="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-3">
+      <!-- Informasi kontak -->
       <div>
         <h3 class="text-lg font-bold text-white">Kontak</h3>
         <ul class="mt-4 space-y-2 text-sm">
@@ -161,6 +191,7 @@
         </ul>
       </div>
 
+      <!-- Navigasi -->
       <div>
         <h3 class="text-lg font-bold text-white">Navigasi</h3>
         <ul class="mt-4 space-y-2 text-sm">
@@ -171,6 +202,7 @@
         </ul>
       </div>
 
+      <!-- Media sosial -->
       <div>
         <h3 class="text-lg font-bold text-white">Media Sosial</h3>
         <ul class="mt-4 flex gap-3 text-sm font-semibold">
@@ -181,20 +213,30 @@
       </div>
     </div>
 
+    <!-- Copyright -->
     <div class="border-t border-white/10 py-5 text-center text-xs">
       &copy; 2026 Muhammad Arkan Zaky. Punya Zaky intinya.
     </div>
   </footer>
 
+  <!-- ==================== MODAL DETAIL PROYEK ==================== -->
   <div id="modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <!-- Overlay gelap di belakang modal -->
     <div id="modal-overlay" class="absolute inset-0 bg-ink/70 touch-none"></div>
 
+    <!-- Konten modal -->
     <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-xl bg-white shadow-2xl">
+      <!-- Tombol tutup modal -->
       <button id="modal-close" type="button" aria-label="Tutup"
-        class="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-lg font-bold text-ink shadow transition hover:bg-kunyit focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95">&#10005;</button>
+        class="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-lg font-bold text-ink shadow transition hover:bg-warna hover:text-white focus:outline-none focus-visible:ring-4 focus-visible:ring-warna active:scale-95">&#10005;</button>
 
-      <img id="modal-img" src="" alt="" class="aspect-video w-full rounded-t-xl object-cover object-top" />
+      <!-- Placeholder visual proyek di dalam modal -->
+      <div id="modal-banner" class="flex aspect-video w-full flex-col items-center justify-center rounded-t-xl p-6 text-center text-white">
+        <span id="modal-banner-label" class="text-4xl font-extrabold tracking-wide"></span>
+        <span id="modal-banner-sub" class="mt-2 text-xs uppercase tracking-widest opacity-90"></span>
+      </div>
 
+      <!-- Informasi detail proyek -->
       <div class="p-6">
         <h3 id="modal-title" class="text-2xl font-extrabold text-ink"></h3>
         <p id="modal-desc" class="mt-3 leading-relaxed"></p>
@@ -205,34 +247,44 @@
     </div>
   </div>
 
+  <!-- ==================== SCRIPT INTERAKSI ==================== -->
   <script>
+    // Toggle menu navigasi mobile
     const btn = document.getElementById('menu-btn');
     const menu = document.getElementById('mobile-menu');
     btn.addEventListener('click', () => {
       const open = menu.classList.toggle('hidden') === false;
       btn.setAttribute('aria-expanded', open);
     });
+    // Tutup menu mobile setelah link dipilih
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
       menu.classList.add('hidden');
       btn.setAttribute('aria-expanded', false);
     }));
 
+    // Data detail proyek untuk modal
     const projects = [
       {
         title: 'Website Toko Online',
-        img: 'p1.png',
+        label: 'WEB',
+        sub: 'Toko Online',
+        gradient: 'bg-gradient-to-br from-emerald-700 via-teal-600 to-ink',
         desc: 'Website katalog yang menampilkan produk beserta informasinya, dibuat responsif agar nyaman dibuka dari ponsel maupun komputer.',
         tech: ['HTML', 'CSS', 'JavaScript']
       },
       {
         title: 'Desain UI/UX',
-        img: 'p2.png',
+        label: 'UI/UX',
+        sub: 'E-Voting App',
+        gradient: 'bg-gradient-to-br from-rose-700 via-red-600 to-ink',
         desc: 'Rancangan antarmuka dan alur penggunaan aplikasi pemilihan kandidat, mulai dari pemilihan, verifikasi identitas, hingga konfirmasi.',
         tech: ['Figma']
       },
       {
         title: 'Desain Sosial Media',
-        img: 'p3.png',
+        label: 'SOSMED',
+        sub: 'Desain Carousel',
+        gradient: 'bg-gradient-to-br from-indigo-800 via-tide to-warna',
         desc: 'Rangkaian desain visual berbentuk carousel untuk platform sosial media, dengan tata letak yang konsisten di setiap slide.',
         tech: ['CorelDRAW', 'Figma']
       }
@@ -242,13 +294,16 @@
     const closeBtn = document.getElementById('modal-close');
     let lastFocus = null;
 
+    // Buka modal sesuai proyek yang dipilih
     function openModal(i) {
       const p = projects[i];
       document.getElementById('modal-title').textContent = p.title;
       document.getElementById('modal-desc').textContent = p.desc;
-      const img = document.getElementById('modal-img');
-      img.src = p.img;
-      img.alt = p.title;
+
+      const banner = document.getElementById('modal-banner');
+      banner.className = `flex aspect-video w-full flex-col items-center justify-center rounded-t-xl p-6 text-center text-white ${p.gradient}`;
+      document.getElementById('modal-banner-label').textContent = p.label;
+      document.getElementById('modal-banner-sub').textContent = p.sub;
 
       const list = document.getElementById('modal-tech');
       list.innerHTML = '';
@@ -259,6 +314,7 @@
         list.appendChild(li);
       });
 
+      // Simpan fokus, tampilkan modal, dan kunci scroll halaman
       lastFocus = document.activeElement;
       modal.classList.remove('hidden');
       modal.classList.add('flex');
@@ -266,6 +322,7 @@
       closeBtn.focus({ preventScroll: true });
     }
 
+    // Tutup modal dan kembalikan fokus ke pemicu
     function closeModal() {
       modal.classList.add('hidden');
       modal.classList.remove('flex');
@@ -273,6 +330,7 @@
       if (lastFocus) lastFocus.focus({ preventScroll: true });
     }
 
+    // Hubungkan tombol detail dan kontrol penutupan modal
     document.querySelectorAll('[data-project]').forEach(b =>
       b.addEventListener('click', () => openModal(b.dataset.project)));
     closeBtn.addEventListener('click', closeModal);
